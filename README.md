@@ -104,3 +104,62 @@ testing of every AI Connect feature.
 Successfully built and installed the v0.1.30 release in the local WordPress
 environment. The original repository work and previous plugin backups were
 preserved.
+
+## Integration Architecture
+
+The following diagram illustrates the main components involved in the
+local AI Connect integration.
+
+```mermaid
+flowchart TD
+    A[User] --> B[WordPress Test Page]
+    B --> C[AI Connect Chat]
+    C --> D[AI Wallet]
+    D --> E[ChatGPT]
+    E --> F[WordPress MCP Endpoint]
+    F --> G[search_posts]
+    F --> H[get_post]
+    G --> I[WordPress Content]
+    H --> I
+    I --> E
+    E --> B
+```
+
+## Local Development Environment
+
+| Component | Version or configuration |
+|---|---|
+| Operating system | Ubuntu 24.04.4 on WSL2 |
+| Node.js | 26.15.1 |
+| npm | 11.21.3 |
+| Web server | Apache |
+| CMS | WordPress |
+| Integration release | v0.1.30 |
+| Version control | Git |
+
+## Technical Validation
+
+The local MCP endpoint was tested using HTTP requests and JSON-RPC.
+
+| Test | Result |
+|---|---|
+| MCP tools/list HTTP response | 200 OK |
+| tools/list | Passed |
+| search_posts | Passed |
+| get_post | Passed |
+| WordPress chat interaction | Passed |
+
+The tests confirmed that the integration could discover MCP tools,
+search WordPress content, and retrieve an individual WordPress page.
+
+## Project Scope and Limitations
+
+This was a local integration and upgrade exercise. It did not test every
+AI Connect feature.
+
+WooCommerce variation retrieval was not tested because WooCommerce
+was not installed in the local environment.
+
+The project documents my practical installation, configuration,
+testing, and troubleshooting experience with the official TensorPass
+AI Connect software.
