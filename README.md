@@ -163,3 +163,18 @@ was not installed in the local environment.
 The project documents my practical installation, configuration,
 testing, and troubleshooting experience with the official TensorPass
 AI Connect software.
+
+
+## Practical Evidence Screenshots
+
+### 1. WordPress AI Connect Chat
+![WordPress AI Connect Chat](screenshots/01-wordpress-ai-chat.jpeg)
+
+### 2. Active AI Connect Plugin
+![Active AI Connect Plugin](screenshots/02-active-ai-connect-plugin.jpeg)
+
+### 3. MCP Tools List
+![MCP Tools List](screenshots/03-mcp-tools-list.png)
+
+### 4. MCP Search Posts Execution
+![MCP Search Posts Execution](screenshots/04-mcp-search-posts.png)
